@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Портфолио Лилии — графический дизайн, айдентика, иллюстрации и цифровые проекты.">
+  <meta name="theme-color" content="#241064">
+  <title>Лилия — графический дизайнер</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="На главную"><span class="brand-mark">L</span><span>lilia<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#home">Главная</a>
+      <a href="#about">Обо мне</a>
+      <a href="#portfolio">Портфолио</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="header-cta" href="#contacts">Обсудить проект <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> ГРАФИЧЕСКИЙ ДИЗАЙН · DIGITAL ART</p>
+        <h1>Привет,<br>я <span>Лилия</span><i>✳</i></h1>
+        <p class="hero-text">Создаю визуальные истории, которые помогают идеям обрести характер. От айдентики бренда до иллюстраций и цифровых интерфейсов.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#portfolio">Смотреть работы <span>↘</span></a>
+          <a class="text-link" href="#about">Немного обо мне <span>→</span></a>
+        </div>
+        <div class="hero-note"><span class="note-star">✳</span><span>В дизайне<br>с 2021 года</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="portrait-frame"><img src="assets/p1_img1.webp" alt="Фотография Лилии из авторского портфолио"></div>
+        <span class="orbit orbit-one">✳</span><span class="orbit orbit-two">✦</span>
+        <span class="vertical-note">DESIGN IS A WAY TO TELL A STORY</span>
+        <div class="hero-sticker">creative<br>mind<span>✳</span></div>
+      </div>
+      <a class="scroll-hint" href="#about"><span></span> ЛИСТАЙ ВНИЗ</a>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">01 / ЗНАКОМСТВО</p>
+        <h2>Дизайн — это<br><span>мой способ</span> думать.</h2>
+      </div>
+      <div class="about-content">
+        <p class="about-lead">Я Лилия, графический дизайнер. Мне нравится превращать идеи в цельные визуальные решения — выразительные, понятные и наполненные настроением.</p>
+        <p>В моём портфолио собраны разные направления: фирменный стиль, полиграфия, оформление меню, интерфейсы приложений, цифровые иллюстрации и социальные плакаты. Каждый проект для меня — возможность поэкспериментировать с цветом, типографикой и композицией.</p>
+        <p>Я постоянно учусь, пробую новые инструменты и ищу интересные визуальные приёмы. Мне важно, чтобы дизайн не просто выглядел красиво, а помогал передать нужную мысль и запоминался.</p>
+        <div class="skills"><span>Айдентика</span><span>Полиграфия</span><span>UI-дизайн</span><span>Иллюстрация</span><span>Digital art</span></div>
+      </div>
+      <div class="about-decoration">L<span>✳</span></div>
+    </section>
+
+    <section class="portfolio section" id="portfolio">
+      <div class="portfolio-top">
+        <div><p class="eyebrow">02 / ИЗБРАННОЕ</p><h2>Мои <span>работы</span></h2></div>
+        <p class="portfolio-intro">Небольшая подборка проектов из моего портфолио. Разные задачи, стили и настроения — объединённые вниманием к деталям.</p>
+      </div>
+      <div class="filter-row" aria-label="Фильтр проектов">
+        <button class="filter active" data-filter="all">Все работы</button>
+        <button class="filter" data-filter="print">Полиграфия</button>
+        <button class="filter" data-filter="identity">Айдентика</button>
+        <button class="filter" data-filter="digital">Digital</button>
+        <button class="filter" data-filter="illustration">Иллюстрация</button>
+      </div>
+      <div class="gallery">
+        <article class="project project-tall" data-category="print">
+          <button class="project-image" data-full="assets/p2_img1.webp" aria-label="Увеличить проект: новогодняя открытка"><img src="assets/p2_img1.webp" alt="Новогодняя открытка с графической иллюстрацией" loading="lazy"><span class="zoom">↗</span></button>
+          <div class="project-meta"><div><h3>Новогодние открытки</h3><p>Полиграфия · Иллюстрация</p></div><span>01</span></div>
+        </article>
+        <article class="project" data-category="identity">
+          <button class="project-image" data-full="assets/p4_img1.webp" aria-label="Увеличить проект: айдентика бренда"><img src="assets/p4_img1.webp" alt="Разработка фирменного стиля бренда «Тихий час»" loading="lazy"><span class="zoom">↗</span></button>
+          <div class="project-meta"><div><h3>Айдентика бренда</h3><p>Логотип · Фирменный стиль</p></div><span>02</span></div>
+        </article>
+        <article class="project" data-category="print">
+          <button class="project-image" data-full="assets/p7_img2.webp" aria-label="Увеличить проект: визитки"><img src="assets/p7_img2.webp" alt="Дизайн визитных карточек Moon Place" loading="lazy"><span class="zoom">↗</span></button>
+          <div class="project-meta"><div><h3>Визитные карточки</h3><p>Полиграфия · Брендинг</p></div><span>03</span></div>
+        </article>
+        <article class="project" data-category="print">
+          <button class="project-image" data-full="assets/menu_board.webp" aria-label="Увеличить проект: дизайн меню"><img src="assets/menu_board.webp" alt="Дизайн меню и визуальное оформление кафе «Сырник»" loading="lazy"><span class="zoom">↗</span></button>
+          <div class="project-meta"><div><h3>Дизайн меню</h3><p>Полиграфия · Оформление кафе</p></div><span>04</span></div>
+        </article>
+        <article class="project" data-category="digital">
+          <button class="project-image" data-full="assets/p6_img2.webp" aria-label="Увеличить проект: интерфейс приложения"><img src="assets/p6_img2.webp" alt="Экран интерфейса приложения с подборкой ежедневных занятий" loading="lazy"><span class="zoom">↗</span></button>
+          <div class="project-meta"><div><h3>Интерфейс приложения</h3><p>UI-дизайн · Мобильный интерфейс</p></div><span>05</span></div>
+        </article>
+        <article class="project project-tall" data-category="illustration">
+          <button class="project-image" data-full="assets/p9_img3.webp" aria-label="Увеличить проект: цифровая иллюстрация"><img src="assets/p9_img3.webp" alt="Цифровая иллюстрация с персонажем на фоне неба" loading="lazy"><span class="zoom">↗</span></button>
+          <div class="project-meta"><div><h3>Цифровые иллюстрации</h3><p>Digital art · Персонажи</p></div><span>06</span></div>
+        </article>
+        <article class="project" data-category="illustration">
+          <button class="project-image" data-full="assets/p8_img1.webp" aria-label="Увеличить проект: цифровой арт"><img src="assets/p8_img1.webp" alt="Цифровой арт с иллюстрацией девушки" loading="lazy"><span class="zoom">↗</span></button>
+          <div class="project-meta"><div><h3>Digital art</h3><p>Иллюстрация · Постер</p></div><span>07</span></div>
+        </article>
+        <article class="project" data-category="print">
+          <button class="project-image" data-full="assets/p3_img1.webp" aria-label="Увеличить проект: праздничная открытка"><img src="assets/p3_img1.webp" alt="Зелёная новогодняя открытка с персонажем" loading="lazy"><span class="zoom">↗</span></button>
+          <div class="project-meta"><div><h3>Праздничная открытка</h3><p>Полиграфия · Композиция</p></div><span>08</span></div>
+        </article>
+        <article class="project" data-category="digital">
+          <button class="project-image" data-full="assets/p6_img3.webp" aria-label="Увеличить проект: календарь в приложении"><img src="assets/p6_img3.webp" alt="Экран календаря в интерфейсе мобильного приложения" loading="lazy"><span class="zoom">↗</span></button>
+          <div class="project-meta"><div><h3>Экран календаря</h3><p>UI-дизайн · Приложение</p></div><span>09</span></div>
+        </article>
+        <article class="project" data-category="illustration">
+          <button class="project-image" data-full="assets/p10_img1.webp" aria-label="Увеличить проект: социальный плакат"><img src="assets/p10_img1.webp" alt="Плакат социальной рекламы" loading="lazy"><span class="zoom">↗</span></button>
+          <div class="project-meta"><div><h3>Социальная реклама</h3><p>Плакат · Визуальная коммуникация</p></div><span>10</span></div>
+        </article>
+      </div>
+      <p class="gallery-note">Все изображения — проекты, представленные в авторском портфолио.</p>
+    </section>
+
+    <section class="contact section" id="contacts">
+      <div class="contact-copy"><p class="eyebrow">03 / СВЯЗЬ</p><h2>Есть идея?<br><span>Давай создадим</span><br>что-то классное.</h2><p>Если тебе близок мой стиль или у тебя есть интересный проект, напиши мне. Буду рада обсудить детали и новые творческие задачи.</p>
+        <div class="contact-details"><a href="mailto:Konanhayumi3656@gmail.com"><span>EMAIL</span>Konanhayumi3656@gmail.com ↗</a><a href="tel:+79678576449"><span>ТЕЛЕФОН</span>+7 (967) 857-64-49 ↗</a></div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <h3>Написать мне</h3>
+        <label for="name">Твоё имя</label><input id="name" name="name" type="text" placeholder="Как к тебе обращаться?" required>
+        <label for="email">Email</label><input id="email" name="email" type="email" placeholder="name@example.com" required>
+        <label for="message">Сообщение</label><textarea id="message" name="message" rows="4" placeholder="Расскажи о своей идее..." required></textarea>
+        <p class="form-hint" id="formHint">Нажимая «Отправить», ты откроешь письмо в своей почтовой программе.</p>
+        <button class="button button-light submit-button" type="submit">Отправить сообщение <span>↗</span></button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">L</span><span>lilia<span class="brand-dot">.</span></span></a>
+    <p>© <span id="year">2026</span> Лилия. Все права защищены.</p>
+    <div class="socials"><a href="https://vk.com/id499506945" target="_blank" rel="noopener noreferrer" aria-label="ВКонтакте">VK ↗</a><a href="https://www.behance.net/e3db89cb" target="_blank" rel="noopener noreferrer" aria-label="Behance">Be ↗</a></div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true"><button class="lightbox-close" aria-label="Закрыть">×</button><img src="" alt="Увеличенное изображение проекта"></div>
+  <script src="script.js"></script>
+</body>
+</html>
